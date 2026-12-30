@@ -1,0 +1,77 @@
+.ban-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 50px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.ban-card {
+  background: var(--card, #181818);
+  border-radius: 14px;
+  border: 1px solid #2a2a2a;
+  box-shadow: var(--shadow, 0 10px 30px rgba(0, 0, 0, 0.85));
+  padding: 32px;
+  width: 350px;
+}
+
+.ban-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--text, #f5f5f5);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.ban-card label {
+  color: var(--text, #f5f5f5);
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  display: block;
+}
+
+.ban-card .ban-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  background: #121212;
+  color: var(--text, #f5f5f5);
+  margin-bottom: 10px;
+  transition: 0.2s ease;
+}
+
+.ban-card .ban-input::placeholder {
+  color: var(--muted, #888888);
+}
+
+.ban-card .ban-input:focus {
+  outline: none;
+  border-color: #666666;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.08);
+  background: #1e1e1e;
+  color: var(--text, #f5f5f5);
+}
+
+.ban-card .ban-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  background: #f97316;
+  border: none;
+  color: #000000;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.25);
+  transition: 0.2s ease;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.ban-card .ban-btn:hover {
+  background: #fb923c;
+  box-shadow: 0 6px 18px rgba(249, 115, 22, 0.4);
+  transform: translateY(-2px);
+}

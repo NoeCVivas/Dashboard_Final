@@ -1,0 +1,129 @@
+.tabla-container {
+  background: #141414;
+  border-radius: 10px;
+  border: 1px solid #2a2a2a;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 1400px;
+  overflow-x: auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  color: #cccccc;
+  font-size: 15px;
+  min-width: 700px;
+  background-color: transparent;
+}
+
+.thead-dark {
+  background: #000000;
+}
+
+.tabla thead th {
+  padding: 14px 18px;
+  text-align: left;
+  font-weight: 700;
+  color: #ffffff;
+  border-bottom: 1px solid #333333;
+}
+
+.tabla tbody tr {
+  background-color: #161616;
+  transition: 0.15s ease;
+}
+
+.tabla tbody tr:nth-child(even) {
+  background-color: #1c1c1c;
+}
+
+.tabla tbody tr:hover {
+  background-color: #262626;
+}
+
+.tabla td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #2a2a2a;
+  color: #d4d4d4;
+}
+
+.tabla th.acciones-col {
+  text-align: center;
+}
+
+.estado-pill {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  display: inline-block;
+}
+
+.estado-activo {
+  background: #222222;
+  color: #ffffff;
+  border: 1px solid #555555;
+}
+
+.estado-inactivo {
+  background: #1a1a1a;
+  color: #ff4b4b;
+  border: 1px solid #ff4b4b;
+}
+
+.tabla .acciones-btn {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-action {
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #444444;
+  background: #222222;
+  color: #e5e5e5;
+  transition: 0.2s ease;
+}
+
+.btn-action:hover {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-delete {
+  border-color: #ff4c4c;
+  color: #ff4c4c;
+  background: transparent;
+}
+
+.btn-delete:hover {
+  background: #331111;
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+@media (max-width: 1024px) {
+  .tabla-container { padding: 14px; }
+  .tabla td, .tabla thead th { padding: 12px 14px; font-size: 14px; }
+  .btn-action { padding: 6px 10px; font-size: 13px; }
+  .tabla .acciones-btn { gap: 8px; }
+}
+
+@media (max-width: 768px) {
+  .tabla-container { padding: 10px; overflow-x: auto; }
+  .tabla { min-width: 600px; font-size: 13px; }
+  .tabla td, .tabla thead th { padding: 10px; }
+  .tabla thead th { font-size: 13px; }
+  .btn-action { padding: 5px 8px; font-size: 12px; }
+  .tabla .acciones-btn { gap: 6px; }
+  .estado-pill { padding: 4px 8px; font-size: 11px; }
+}
